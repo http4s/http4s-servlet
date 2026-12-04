@@ -78,7 +78,7 @@ lazy val examples = project
     description := "Examples for http4s-servlet",
     startYear := Some(2013),
     fork := true,
-    Jetty / containerLibs := List("org.eclipse.jetty.ee8" % "jetty-ee8-runner" % "12.0.41"),
+    Jetty / containerLibs := List("org.eclipse.jetty.ee8" % "jetty-ee8-runner" % "12.0.42"),
     libraryDependencies ++= Seq(
       "jakarta.servlet" % "jakarta.servlet-api" % servletApiVersion % Provided
     ),
