@@ -27,7 +27,7 @@ ThisBuild / startYear := Some(2013)
 lazy val root = tlCrossRootProject.aggregate(servlet, examples)
 
 val asyncHttpClientVersion = "2.12.3"
-val jettyVersion = "12.1.15"
+val jettyVersion = "12.1.16"
 val http4sVersion = "0.23.30"
 val munitCatsEffectVersion = "2.2.0"
 val servletApiVersion = "5.0.0"
